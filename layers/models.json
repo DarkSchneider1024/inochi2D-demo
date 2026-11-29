@@ -1111,5 +1111,47 @@
   "build": "1.0-alpha",
   "private": false,
   "category": "story"
+ },
+ {
+  "id": "jack_boyv3",
+  "name": "jack_boyv3",
+  "build": "1.0-alpha",
+  "private": false,
+  "category": "story"
+ },
+ {
+  "id": "jack_boyv3_side",
+  "name": "jack_boyv3_side",
+  "build": "1.0-alpha",
+  "private": false,
+  "category": "story"
+ },
+ {
+  "id": "bean_man_grandpav3",
+  "name": "bean_man_grandpav3",
+  "build": "1.0-alpha",
+  "private": false,
+  "category": "story"
+ },
+ {
+  "id": "bean_man_grandpav3_side",
+  "name": "bean_man_grandpav3_side",
+  "build": "1.0-alpha",
+  "private": false,
+  "category": "story"
+ },
+ {
+  "id": "giant_burlyv3",
+  "name": "giant_burlyv3",
+  "build": "1.0-alpha",
+  "private": false,
+  "category": "story"
+ },
+ {
+  "id": "giant_burlyv3_side",
+  "name": "giant_burlyv3_side",
+  "build": "1.0-alpha",
+  "private": false,
+  "category": "story"
  }
 ]

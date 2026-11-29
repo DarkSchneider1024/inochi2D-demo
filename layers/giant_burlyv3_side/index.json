@@ -1,0 +1,1632 @@
+{
+ "id": "giant_burlyv3_side",
+ "private": false,
+ "name": "giant_burlyv3_side",
+ "W": 713,
+ "H": 1988,
+ "build": "1.0-alpha",
+ "layers": [
+  {
+   "name": "鞋_L",
+   "file": "00.webp",
+   "x": 291,
+   "y": 1560,
+   "w": 417,
+   "h": 422,
+   "group": "Body/Thigh B/Shin B/Foot B",
+   "hidden": false,
+   "backing": false,
+   "z": 0.755,
+   "suspects": [
+    {
+     "type": "藏線",
+     "box": [
+      286,
+      1652,
+      236,
+      336
+     ],
+     "n": 3234
+    },
+    {
+     "type": "藏線",
+     "box": [
+      288,
+      1555,
+      285,
+      81
+     ],
+     "n": 1951
+    }
+   ]
+  },
+  {
+   "name": "大腿_L",
+   "file": "01.webp",
+   "x": 263,
+   "y": 1064,
+   "w": 281,
+   "h": 360,
+   "group": "Body/Thigh B",
+   "hidden": false,
+   "backing": false,
+   "z": 0.75,
+   "suspects": [
+    {
+     "type": "藏線",
+     "box": [
+      259,
+      1059,
+      288,
+      370
+     ],
+     "n": 6811
+    },
+    {
+     "type": "藏線",
+     "box": [
+      410,
+      1059,
+      129,
+      43
+     ],
+     "n": 785
+    },
+    {
+     "type": "藏線",
+     "box": [
+      479,
+      1165,
+      23,
+      23
+     ],
+     "n": 48
+    }
+   ]
+  },
+  {
+   "name": "小腿_L",
+   "file": "02.webp",
+   "x": 303,
+   "y": 1346,
+   "w": 268,
+   "h": 284,
+   "group": "Body/Thigh B/Shin B",
+   "hidden": false,
+   "backing": false,
+   "z": 0.746,
+   "suspects": [
+    {
+     "type": "藏線",
+     "box": [
+      299,
+      1341,
+      84,
+      285
+     ],
+     "n": 2283
+    }
+   ]
+  },
+  {
+   "name": "手肘_L",
+   "file": "03.webp",
+   "x": 478,
+   "y": 714,
+   "w": 190,
+   "h": 325,
+   "group": "Body/Arm B/Forearm B",
+   "hidden": false,
+   "backing": false,
+   "z": 0.7122,
+   "suspects": [
+    {
+     "type": "藏線",
+     "box": [
+      473,
+      710,
+      108,
+      98
+     ],
+     "n": 352
+    }
+   ]
+  },
+  {
+   "name": "上臂_L",
+   "file": "04.webp",
+   "x": 428,
+   "y": 378,
+   "w": 235,
+   "h": 416,
+   "group": "Body/Arm B",
+   "hidden": false,
+   "backing": false,
+   "z": 0.712,
+   "suspects": [
+    {
+     "type": "藏線",
+     "box": [
+      424,
+      444,
+      155,
+      355
+     ],
+     "n": 1532
+    },
+    {
+     "type": "藏線",
+     "box": [
+      493,
+      382,
+      73,
+      71
+     ],
+     "n": 177
+    }
+   ]
+  },
+  {
+   "name": "下臂_L",
+   "file": "05.webp",
+   "x": 478,
+   "y": 714,
+   "w": 190,
+   "h": 325,
+   "group": "Body/Arm B/Forearm B",
+   "hidden": false,
+   "backing": false,
+   "z": 0.708,
+   "suspects": [
+    {
+     "type": "藏線",
+     "box": [
+      476,
+      843,
+      159,
+      201
+     ],
+     "n": 2473
+    },
+    {
+     "type": "藏線",
+     "box": [
+      473,
+      789,
+      21,
+      61
+     ],
+     "n": 120
+    }
+   ]
+  },
+  {
+   "name": "手掌_L",
+   "file": "06.webp",
+   "x": 487,
+   "y": 989,
+   "w": 148,
+   "h": 236,
+   "group": "Body/Arm B/Forearm B",
+   "hidden": false,
+   "backing": false,
+   "z": 0.707,
+   "suspects": [
+    {
+     "type": "藏線",
+     "box": [
+      483,
+      1103,
+      99,
+      103
+     ],
+     "n": 639
+    },
+    {
+     "type": "藏線",
+     "box": [
+      496,
+      984,
+      79,
+      104
+     ],
+     "n": 336
+    }
+   ]
+  },
+  {
+   "name": "褲頭",
+   "file": "07.webp",
+   "x": 97,
+   "y": 1068,
+   "w": 481,
+   "h": 134,
+   "group": "Body",
+   "hidden": false,
+   "backing": false,
+   "z": 0.69,
+   "suspects": [
+    {
+     "type": "藏線",
+     "box": [
+      113,
+      1062,
+      470,
+      146
+     ],
+     "n": 4911
+    },
+    {
+     "type": "藏線",
+     "box": [
+      411,
+      1062,
+      127,
+      40
+     ],
+     "n": 740
+    }
+   ]
+  },
+  {
+   "name": "影子",
+   "file": "08.webp",
+   "x": 99,
+   "y": 1875,
+   "w": 470,
+   "h": 82,
+   "group": "",
+   "hidden": false,
+   "backing": true,
+   "z": 0.69,
+   "suspects": []
+  },
+  {
+   "name": "後髮_側",
+   "file": "09.webp",
+   "x": 188,
+   "y": 4,
+   "w": 160,
+   "h": 288,
+   "group": "Body/Head",
+   "hidden": false,
+   "backing": false,
+   "z": 0.684,
+   "suspects": [
+    {
+     "type": "藏線",
+     "box": [
+      232,
+      3,
+      122,
+      256
+     ],
+     "n": 2429
+    }
+   ]
+  },
+  {
+   "name": "後髮_主",
+   "file": "10.webp",
+   "x": 236,
+   "y": 4,
+   "w": 241,
+   "h": 204,
+   "group": "Body/Head",
+   "hidden": false,
+   "backing": true,
+   "z": 0.68,
+   "suspects": []
+  },
+  {
+   "name": "鞋_R",
+   "file": "11.webp",
+   "x": 101,
+   "y": 1561,
+   "w": 417,
+   "h": 422,
+   "group": "Body/Thigh F/Shin F/Foot F",
+   "hidden": false,
+   "backing": false,
+   "z": 0.618,
+   "suspects": [
+    {
+     "type": "藏線",
+     "box": [
+      103,
+      1558,
+      265,
+      24
+     ],
+     "n": 258
+    }
+   ]
+  },
+  {
+   "name": "大腿_R",
+   "file": "12.webp",
+   "x": 132,
+   "y": 1064,
+   "w": 281,
+   "h": 360,
+   "group": "Body/Thigh F",
+   "hidden": false,
+   "backing": false,
+   "z": 0.615,
+   "suspects": [
+    {
+     "type": "藏線",
+     "box": [
+      136,
+      1059,
+      281,
+      112
+     ],
+     "n": 2691
+    },
+    {
+     "type": "藏線",
+     "box": [
+      131,
+      1341,
+      245,
+      88
+     ],
+     "n": 1775
+    },
+    {
+     "type": "藏線",
+     "box": [
+      132,
+      1177,
+      35,
+      52
+     ],
+     "n": 156
+    }
+   ]
+  },
+  {
+   "name": "小腿_R",
+   "file": "13.webp",
+   "x": 107,
+   "y": 1346,
+   "w": 268,
+   "h": 284,
+   "group": "Body/Thigh F/Shin F",
+   "hidden": false,
+   "backing": false,
+   "z": 0.612,
+   "suspects": []
+  },
+  {
+   "name": "襯衫下擺",
+   "file": "14.webp",
+   "x": 95,
+   "y": 905,
+   "w": 484,
+   "h": 242,
+   "group": "Body",
+   "hidden": false,
+   "backing": false,
+   "z": 0.6,
+   "suspects": [
+    {
+     "type": "藏線",
+     "box": [
+      118,
+      900,
+      456,
+      199
+     ],
+     "n": 1950
+    }
+   ]
+  },
+  {
+   "name": "毛領_後",
+   "file": "15.webp",
+   "x": 230,
+   "y": 289,
+   "w": 213,
+   "h": 121,
+   "group": "Body",
+   "hidden": false,
+   "backing": false,
+   "z": 0.597,
+   "suspects": [
+    {
+     "type": "藏線",
+     "box": [
+      335,
+      284,
+      92,
+      45
+     ],
+     "n": 109
+    }
+   ]
+  },
+  {
+   "name": "脖子",
+   "file": "16.webp",
+   "x": 287,
+   "y": 234,
+   "w": 140,
+   "h": 254,
+   "group": "Body",
+   "hidden": false,
+   "backing": false,
+   "z": 0.59,
+   "suspects": []
+  },
+  {
+   "name": "胸腔",
+   "file": "17.webp",
+   "x": 149,
+   "y": 384,
+   "w": 403,
+   "h": 434,
+   "group": "Body",
+   "hidden": false,
+   "backing": true,
+   "z": 0.58,
+   "suspects": []
+  },
+  {
+   "name": "背心_R",
+   "file": "18.webp",
+   "x": 96,
+   "y": 394,
+   "w": 318,
+   "h": 702,
+   "group": "Body",
+   "hidden": false,
+   "backing": false,
+   "z": 0.56,
+   "suspects": [
+    {
+     "type": "藏線",
+     "box": [
+      99,
+      393,
+      319,
+      681
+     ],
+     "n": 11522
+    }
+   ]
+  },
+  {
+   "name": "背心_L",
+   "file": "19.webp",
+   "x": 392,
+   "y": 394,
+   "w": 186,
+   "h": 702,
+   "group": "Body",
+   "hidden": false,
+   "backing": false,
+   "z": 0.55,
+   "suspects": [
+    {
+     "type": "藏線",
+     "box": [
+      386,
+      812,
+      166,
+      222
+     ],
+     "n": 3899
+    },
+    {
+     "type": "藏線",
+     "box": [
+      450,
+      389,
+      63,
+      46
+     ],
+     "n": 132
+    }
+   ]
+  },
+  {
+   "name": "腰帶",
+   "file": "20.webp",
+   "x": 151,
+   "y": 813,
+   "w": 396,
+   "h": 216,
+   "group": "Body",
+   "hidden": false,
+   "backing": false,
+   "z": 0.53,
+   "suspects": [
+    {
+     "type": "藏線",
+     "box": [
+      146,
+      844,
+      49,
+      47
+     ],
+     "n": 407
+    }
+   ]
+  },
+  {
+   "name": "脖子影",
+   "file": "21.webp",
+   "x": 273,
+   "y": 274,
+   "w": 183,
+   "h": 121,
+   "group": "Body/Head",
+   "hidden": false,
+   "backing": false,
+   "z": 0.5,
+   "suspects": []
+  },
+  {
+   "name": "下顎影",
+   "file": "22.webp",
+   "x": 285,
+   "y": 280,
+   "w": 49,
+   "h": 95,
+   "group": "Body/Head",
+   "hidden": false,
+   "backing": false,
+   "z": 0.5,
+   "suspects": []
+  },
+  {
+   "name": "手肘_R",
+   "file": "23.webp",
+   "x": 4,
+   "y": 714,
+   "w": 190,
+   "h": 325,
+   "group": "Body/Arm F/Forearm F",
+   "hidden": false,
+   "backing": false,
+   "z": 0.4662,
+   "suspects": []
+  },
+  {
+   "name": "上臂_R",
+   "file": "24.webp",
+   "x": 9,
+   "y": 378,
+   "w": 235,
+   "h": 416,
+   "group": "Body/Arm F",
+   "hidden": false,
+   "backing": false,
+   "z": 0.466,
+   "suspects": []
+  },
+  {
+   "name": "下臂_R",
+   "file": "25.webp",
+   "x": 4,
+   "y": 714,
+   "w": 190,
+   "h": 325,
+   "group": "Body/Arm F/Forearm F",
+   "hidden": false,
+   "backing": false,
+   "z": 0.462,
+   "suspects": [
+    {
+     "type": "藏線",
+     "box": [
+      64,
+      985,
+      87,
+      32
+     ],
+     "n": 245
+    },
+    {
+     "type": "藏線",
+     "box": [
+      38,
+      985,
+      28,
+      37
+     ],
+     "n": 80
+    }
+   ]
+  },
+  {
+   "name": "手掌_R",
+   "file": "26.webp",
+   "x": 37,
+   "y": 989,
+   "w": 148,
+   "h": 236,
+   "group": "Body/Arm F/Forearm F",
+   "hidden": false,
+   "backing": false,
+   "z": 0.461,
+   "suspects": []
+  },
+  {
+   "name": "毛領_前",
+   "file": "27.webp",
+   "x": 129,
+   "y": 287,
+   "w": 415,
+   "h": 168,
+   "group": "Body",
+   "hidden": false,
+   "backing": false,
+   "z": 0.455,
+   "suspects": [
+    {
+     "type": "藏線",
+     "box": [
+      383,
+      281,
+      55,
+      61
+     ],
+     "n": 95
+    }
+   ]
+  },
+  {
+   "name": "耳朵_R",
+   "file": "28.webp",
+   "x": 246,
+   "y": 156,
+   "w": 45,
+   "h": 99,
+   "group": "Body/Head",
+   "hidden": false,
+   "backing": false,
+   "z": 0.41,
+   "suspects": [
+    {
+     "type": "藏線",
+     "box": [
+      265,
+      153,
+      31,
+      107
+     ],
+     "n": 222
+    }
+   ]
+  },
+  {
+   "name": "耳朵_L",
+   "file": "29.webp",
+   "x": 444,
+   "y": 169,
+   "w": 10,
+   "h": 86,
+   "group": "Body/Head",
+   "hidden": true,
+   "backing": false,
+   "z": 0.4,
+   "suspects": []
+  },
+  {
+   "name": "臉",
+   "file": "30.webp",
+   "x": 276,
+   "y": 59,
+   "w": 176,
+   "h": 290,
+   "group": "Body/Head",
+   "hidden": false,
+   "backing": false,
+   "z": 0.39,
+   "suspects": [
+    {
+     "type": "藏線",
+     "box": [
+      272,
+      54,
+      184,
+      143
+     ],
+     "n": 685
+    },
+    {
+     "type": "藏線",
+     "box": [
+      274,
+      245,
+      180,
+      107
+     ],
+     "n": 127
+    }
+   ]
+  },
+  {
+   "name": "鬍子",
+   "file": "31.webp",
+   "x": 276,
+   "y": 59,
+   "w": 176,
+   "h": 290,
+   "group": "Body/Head",
+   "hidden": false,
+   "backing": false,
+   "z": 0.388,
+   "suspects": [
+    {
+     "type": "藏線",
+     "box": [
+      273,
+      134,
+      25,
+      57
+     ],
+     "n": 221
+    },
+    {
+     "type": "藏線",
+     "box": [
+      429,
+      134,
+      26,
+      56
+     ],
+     "n": 200
+    }
+   ]
+  },
+  {
+   "name": "故事差分_臉紅_1",
+   "file": "32.webp",
+   "x": 303,
+   "y": 221,
+   "w": 135,
+   "h": 132,
+   "group": "Body/Head",
+   "hidden": true,
+   "backing": false,
+   "z": 0.385,
+   "suspects": []
+  },
+  {
+   "name": "故事差分_臉紅_2",
+   "file": "33.webp",
+   "x": 281,
+   "y": 201,
+   "w": 162,
+   "h": 97,
+   "group": "Body/Head",
+   "hidden": true,
+   "backing": false,
+   "z": 0.385,
+   "suspects": []
+  },
+  {
+   "name": "故事差分_臉紅_3",
+   "file": "34.webp",
+   "x": 292,
+   "y": 120,
+   "w": 151,
+   "h": 159,
+   "group": "Body/Head",
+   "hidden": true,
+   "backing": false,
+   "z": 0.385,
+   "suspects": []
+  },
+  {
+   "name": "鼻子",
+   "file": "35.webp",
+   "x": 358,
+   "y": 220,
+   "w": 50,
+   "h": 44,
+   "group": "Body/Head",
+   "hidden": false,
+   "backing": false,
+   "z": 0.36,
+   "suspects": []
+  },
+  {
+   "name": "下唇陰影",
+   "file": "36.webp",
+   "x": 379,
+   "y": 281,
+   "w": 7,
+   "h": 3,
+   "group": "Body/Head/Mouth",
+   "hidden": true,
+   "backing": false,
+   "z": 0.35,
+   "suspects": []
+  },
+  {
+   "name": "口腔",
+   "file": "37.webp",
+   "x": 378,
+   "y": 272,
+   "w": 10,
+   "h": 4,
+   "group": "Body/Head/Mouth",
+   "hidden": true,
+   "backing": false,
+   "z": 0.34,
+   "suspects": []
+  },
+  {
+   "name": "舌頭",
+   "file": "38.webp",
+   "x": 380,
+   "y": 273,
+   "w": 4,
+   "h": 3,
+   "group": "Body/Head/Mouth",
+   "hidden": true,
+   "backing": false,
+   "z": 0.33,
+   "suspects": []
+  },
+  {
+   "name": "下排牙齒",
+   "file": "39.webp",
+   "x": 380,
+   "y": 273,
+   "w": 5,
+   "h": 3,
+   "group": "Body/Head/Mouth",
+   "hidden": true,
+   "backing": false,
+   "z": 0.32,
+   "suspects": []
+  },
+  {
+   "name": "上排牙齒",
+   "file": "40.webp",
+   "x": 379,
+   "y": 272,
+   "w": 7,
+   "h": 3,
+   "group": "Body/Head/Mouth",
+   "hidden": true,
+   "backing": false,
+   "z": 0.31,
+   "suspects": []
+  },
+  {
+   "name": "上唇",
+   "file": "41.webp",
+   "x": 339,
+   "y": 255,
+   "w": 87,
+   "h": 25,
+   "group": "Body/Head/Mouth",
+   "hidden": false,
+   "backing": false,
+   "z": 0.3,
+   "suspects": [
+    {
+     "type": "碎塊",
+     "box": [
+      370,
+      253,
+      26,
+      14
+     ],
+     "n": 82
+    }
+   ]
+  },
+  {
+   "name": "故事差分_嘴_笑_Happy",
+   "file": "42.webp",
+   "x": 348,
+   "y": 263,
+   "w": 71,
+   "h": 26,
+   "group": "Body/Head/Mouth",
+   "hidden": true,
+   "backing": false,
+   "z": 0.298,
+   "suspects": []
+  },
+  {
+   "name": "故事差分_嘴_平_Angry",
+   "file": "43.webp",
+   "x": 358,
+   "y": 267,
+   "w": 50,
+   "h": 14,
+   "group": "Body/Head/Mouth",
+   "hidden": true,
+   "backing": false,
+   "z": 0.298,
+   "suspects": []
+  },
+  {
+   "name": "故事差分_嘴_嘟_Sad",
+   "file": "44.webp",
+   "x": 362,
+   "y": 268,
+   "w": 43,
+   "h": 14,
+   "group": "Body/Head/Mouth",
+   "hidden": true,
+   "backing": false,
+   "z": 0.298,
+   "suspects": []
+  },
+  {
+   "name": "故事差分_嘴_啊_Laugh",
+   "file": "45.webp",
+   "x": 345,
+   "y": 263,
+   "w": 76,
+   "h": 31,
+   "group": "Body/Head/Mouth",
+   "hidden": true,
+   "backing": false,
+   "z": 0.298,
+   "suspects": []
+  },
+  {
+   "name": "嘴_啊",
+   "file": "46.webp",
+   "x": 357,
+   "y": 264,
+   "w": 52,
+   "h": 36,
+   "group": "Body/Head/Mouth",
+   "hidden": true,
+   "backing": false,
+   "z": 0.29,
+   "suspects": []
+  },
+  {
+   "name": "嘴_喔",
+   "file": "47.webp",
+   "x": 369,
+   "y": 264,
+   "w": 29,
+   "h": 36,
+   "group": "Body/Head/Mouth",
+   "hidden": true,
+   "backing": false,
+   "z": 0.28,
+   "suspects": []
+  },
+  {
+   "name": "下眼線_R",
+   "file": "48.webp",
+   "x": 317,
+   "y": 196,
+   "w": 44,
+   "h": 17,
+   "group": "Body/Head/Eye R",
+   "hidden": false,
+   "backing": false,
+   "z": 0.26,
+   "suspects": []
+  },
+  {
+   "name": "眼白_R",
+   "file": "49.webp",
+   "x": 317,
+   "y": 186,
+   "w": 42,
+   "h": 21,
+   "group": "Body/Head/Eye R/EyeBall R",
+   "hidden": false,
+   "backing": false,
+   "z": 0.25,
+   "suspects": []
+  },
+  {
+   "name": "眼球_R",
+   "file": "50.webp",
+   "x": 328,
+   "y": 182,
+   "w": 26,
+   "h": 26,
+   "group": "Body/Head/Eye R/EyeBall R",
+   "hidden": false,
+   "backing": false,
+   "z": 0.24,
+   "suspects": [
+    {
+     "type": "藏線",
+     "box": [
+      326,
+      178,
+      32,
+      21
+     ],
+     "n": 61
+    }
+   ]
+  },
+  {
+   "name": "上眼線_R",
+   "file": "51.webp",
+   "x": 307,
+   "y": 182,
+   "w": 63,
+   "h": 16,
+   "group": "Body/Head/Eye R",
+   "hidden": false,
+   "backing": false,
+   "z": 0.23,
+   "suspects": []
+  },
+  {
+   "name": "閉眼線_R",
+   "file": "52.webp",
+   "x": 311,
+   "y": 185,
+   "w": 48,
+   "h": 12,
+   "group": "Body/Head/Eye R",
+   "hidden": true,
+   "backing": false,
+   "z": 0.2295,
+   "suspects": []
+  },
+  {
+   "name": "閉眼線_L",
+   "file": "53.webp",
+   "x": 405,
+   "y": 184,
+   "w": 31,
+   "h": 12,
+   "group": "Body/Head/Eye L",
+   "hidden": true,
+   "backing": false,
+   "z": 0.2295,
+   "suspects": []
+  },
+  {
+   "name": "高光_R",
+   "file": "54.webp",
+   "x": 335,
+   "y": 186,
+   "w": 9,
+   "h": 10,
+   "group": "Body/Head/Eye R/EyeBall R",
+   "hidden": false,
+   "backing": false,
+   "z": 0.19,
+   "suspects": []
+  },
+  {
+   "name": "故事差分_閉眼_R_Happy",
+   "file": "55.webp",
+   "x": 313,
+   "y": 187,
+   "w": 48,
+   "h": 16,
+   "group": "Body/Head/Eye R",
+   "hidden": true,
+   "backing": false,
+   "z": 0.176,
+   "suspects": []
+  },
+  {
+   "name": "故事差分_怒眼_R_Angry",
+   "file": "56.webp",
+   "x": 301,
+   "y": 178,
+   "w": 71,
+   "h": 20,
+   "group": "Body/Head/Eye R",
+   "hidden": true,
+   "backing": false,
+   "z": 0.176,
+   "suspects": []
+  },
+  {
+   "name": "故事差分_哀眼_R_Sad",
+   "file": "57.webp",
+   "x": 301,
+   "y": 178,
+   "w": 71,
+   "h": 23,
+   "group": "Body/Head/Eye R",
+   "hidden": true,
+   "backing": false,
+   "z": 0.176,
+   "suspects": []
+  },
+  {
+   "name": "故事差分_閉眼_R_Laugh",
+   "file": "58.webp",
+   "x": 311,
+   "y": 186,
+   "w": 50,
+   "h": 17,
+   "group": "Body/Head/Eye R",
+   "hidden": true,
+   "backing": false,
+   "z": 0.176,
+   "suspects": []
+  },
+  {
+   "name": "下眼線_L",
+   "file": "59.webp",
+   "x": 414,
+   "y": 193,
+   "w": 21,
+   "h": 16,
+   "group": "Body/Head/Eye L",
+   "hidden": false,
+   "backing": false,
+   "z": 0.16,
+   "suspects": []
+  },
+  {
+   "name": "眼白_L",
+   "file": "60.webp",
+   "x": 405,
+   "y": 186,
+   "w": 30,
+   "h": 21,
+   "group": "Body/Head/Eye L/EyeBall L",
+   "hidden": false,
+   "backing": false,
+   "z": 0.15,
+   "suspects": []
+  },
+  {
+   "name": "眼球_L",
+   "file": "61.webp",
+   "x": 410,
+   "y": 181,
+   "w": 22,
+   "h": 26,
+   "group": "Body/Head/Eye L/EyeBall L",
+   "hidden": false,
+   "backing": false,
+   "z": 0.14,
+   "suspects": []
+  },
+  {
+   "name": "上眼線_L",
+   "file": "62.webp",
+   "x": 404,
+   "y": 182,
+   "w": 33,
+   "h": 16,
+   "group": "Body/Head/Eye L",
+   "hidden": false,
+   "backing": false,
+   "z": 0.13,
+   "suspects": []
+  },
+  {
+   "name": "故事差分_淚_積",
+   "file": "63.webp",
+   "x": 309,
+   "y": 196,
+   "w": 129,
+   "h": 12,
+   "group": "Body/Head",
+   "hidden": true,
+   "backing": false,
+   "z": 0.127,
+   "suspects": [
+    {
+     "type": "碎塊",
+     "box": [
+      396,
+      195,
+      44,
+      14
+     ],
+     "n": 141
+    }
+   ]
+  },
+  {
+   "name": "故事差分_淚_滴",
+   "file": "64.webp",
+   "x": 303,
+   "y": 198,
+   "w": 136,
+   "h": 49,
+   "group": "Body/Head",
+   "hidden": true,
+   "backing": false,
+   "z": 0.127,
+   "suspects": [
+    {
+     "type": "碎塊",
+     "box": [
+      423,
+      197,
+      18,
+      51
+     ],
+     "n": 321
+    }
+   ]
+  },
+  {
+   "name": "高光_L",
+   "file": "65.webp",
+   "x": 413,
+   "y": 186,
+   "w": 9,
+   "h": 9,
+   "group": "Body/Head/Eye L/EyeBall L",
+   "hidden": false,
+   "backing": false,
+   "z": 0.09,
+   "suspects": []
+  },
+  {
+   "name": "故事差分_閉眼_L_Happy",
+   "file": "66.webp",
+   "x": 403,
+   "y": 187,
+   "w": 34,
+   "h": 16,
+   "group": "Body/Head/Eye L",
+   "hidden": true,
+   "backing": false,
+   "z": 0.076,
+   "suspects": []
+  },
+  {
+   "name": "故事差分_怒眼_L_Angry",
+   "file": "67.webp",
+   "x": 401,
+   "y": 180,
+   "w": 37,
+   "h": 22,
+   "group": "Body/Head/Eye L",
+   "hidden": true,
+   "backing": false,
+   "z": 0.076,
+   "suspects": []
+  },
+  {
+   "name": "故事差分_哀眼_L_Sad",
+   "file": "68.webp",
+   "x": 401,
+   "y": 180,
+   "w": 37,
+   "h": 22,
+   "group": "Body/Head/Eye L",
+   "hidden": true,
+   "backing": false,
+   "z": 0.076,
+   "suspects": []
+  },
+  {
+   "name": "故事差分_閉眼_L_Laugh",
+   "file": "69.webp",
+   "x": 403,
+   "y": 186,
+   "w": 34,
+   "h": 17,
+   "group": "Body/Head/Eye L",
+   "hidden": true,
+   "backing": false,
+   "z": 0.076,
+   "suspects": []
+  },
+  {
+   "name": "腮紅_R",
+   "file": "70.webp",
+   "x": 297,
+   "y": 217,
+   "w": 57,
+   "h": 39,
+   "group": "Body/Head",
+   "hidden": true,
+   "backing": false,
+   "z": 0.07,
+   "suspects": []
+  },
+  {
+   "name": "腮紅_L",
+   "file": "71.webp",
+   "x": 412,
+   "y": 217,
+   "w": 28,
+   "h": 39,
+   "group": "Body/Head",
+   "hidden": true,
+   "backing": false,
+   "z": 0.06,
+   "suspects": []
+  },
+  {
+   "name": "頭頂髮",
+   "file": "72.webp",
+   "x": 242,
+   "y": 4,
+   "w": 241,
+   "h": 190,
+   "group": "Body/Head",
+   "hidden": false,
+   "backing": false,
+   "z": 0.03,
+   "suspects": [
+    {
+     "type": "藏線",
+     "box": [
+      239,
+      1,
+      247,
+      188
+     ],
+     "n": 4746
+    }
+   ]
+  },
+  {
+   "name": "Hair Lock 00",
+   "file": "73.webp",
+   "x": 243,
+   "y": 98,
+   "w": 87,
+   "h": 87,
+   "group": "Body/Head",
+   "hidden": false,
+   "backing": false,
+   "z": 0.028,
+   "suspects": [
+    {
+     "type": "藏線",
+     "box": [
+      256,
+      93,
+      66,
+      28
+     ],
+     "n": 269
+    }
+   ]
+  },
+  {
+   "name": "Hair Lock 01",
+   "file": "74.webp",
+   "x": 255,
+   "y": 51,
+   "w": 76,
+   "h": 66,
+   "group": "Body/Head",
+   "hidden": false,
+   "backing": false,
+   "z": 0.0279,
+   "suspects": [
+    {
+     "type": "藏線",
+     "box": [
+      280,
+      46,
+      56,
+      56
+     ],
+     "n": 328
+    }
+   ]
+  },
+  {
+   "name": "Hair Lock 02",
+   "file": "75.webp",
+   "x": 285,
+   "y": 17,
+   "w": 65,
+   "h": 81,
+   "group": "Body/Head",
+   "hidden": false,
+   "backing": false,
+   "z": 0.0278,
+   "suspects": [
+    {
+     "type": "藏線",
+     "box": [
+      323,
+      12,
+      32,
+      77
+     ],
+     "n": 255
+    }
+   ]
+  },
+  {
+   "name": "Hair Lock 03",
+   "file": "76.webp",
+   "x": 328,
+   "y": 5,
+   "w": 58,
+   "h": 81,
+   "group": "Body/Head",
+   "hidden": false,
+   "backing": false,
+   "z": 0.0277,
+   "suspects": [
+    {
+     "type": "藏線",
+     "box": [
+      356,
+      13,
+      35,
+      78
+     ],
+     "n": 270
+    }
+   ]
+  },
+  {
+   "name": "Hair Lock 04",
+   "file": "77.webp",
+   "x": 361,
+   "y": 9,
+   "w": 71,
+   "h": 86,
+   "group": "Body/Head",
+   "hidden": false,
+   "backing": false,
+   "z": 0.0276,
+   "suspects": [
+    {
+     "type": "藏線",
+     "box": [
+      373,
+      30,
+      64,
+      70
+     ],
+     "n": 363
+    }
+   ]
+  },
+  {
+   "name": "Hair Lock 05",
+   "file": "78.webp",
+   "x": 378,
+   "y": 34,
+   "w": 80,
+   "h": 73,
+   "group": "Body/Head",
+   "hidden": false,
+   "backing": false,
+   "z": 0.0275,
+   "suspects": [
+    {
+     "type": "藏線",
+     "box": [
+      381,
+      57,
+      82,
+      55
+     ],
+     "n": 429
+    }
+   ]
+  },
+  {
+   "name": "Hair Lock 06",
+   "file": "79.webp",
+   "x": 386,
+   "y": 61,
+   "w": 92,
+   "h": 57,
+   "group": "Body/Head",
+   "hidden": false,
+   "backing": false,
+   "z": 0.0274,
+   "suspects": [
+    {
+     "type": "藏線",
+     "box": [
+      385,
+      87,
+      93,
+      36
+     ],
+     "n": 327
+    }
+   ]
+  },
+  {
+   "name": "Hair Lock 07",
+   "file": "80.webp",
+   "x": 390,
+   "y": 91,
+   "w": 92,
+   "h": 44,
+   "group": "Body/Head",
+   "hidden": false,
+   "backing": false,
+   "z": 0.0273,
+   "suspects": [
+    {
+     "type": "藏線",
+     "box": [
+      425,
+      118,
+      57,
+      22
+     ],
+     "n": 139
+    }
+   ]
+  },
+  {
+   "name": "Hair Lock 08",
+   "file": "81.webp",
+   "x": 430,
+   "y": 122,
+   "w": 51,
+   "h": 62,
+   "group": "Body/Head",
+   "hidden": false,
+   "backing": false,
+   "z": 0.0272,
+   "suspects": []
+  },
+  {
+   "name": "眉毛_R",
+   "file": "82.webp",
+   "x": 290,
+   "y": 156,
+   "w": 86,
+   "h": 39,
+   "group": "Body/Head",
+   "hidden": false,
+   "backing": false,
+   "z": 0.006,
+   "suspects": []
+  },
+  {
+   "name": "眉毛_L",
+   "file": "83.webp",
+   "x": 384,
+   "y": 158,
+   "w": 57,
+   "h": 35,
+   "group": "Body/Head",
+   "hidden": false,
+   "backing": false,
+   "z": 0.006,
+   "suspects": []
+  },
+  {
+   "name": "故事差分_眉毛_怒",
+   "file": "84.webp",
+   "x": 288,
+   "y": 158,
+   "w": 154,
+   "h": 44,
+   "group": "Body/Head",
+   "hidden": true,
+   "backing": false,
+   "z": 0.006,
+   "suspects": []
+  },
+  {
+   "name": "故事差分_眉毛_哀",
+   "file": "85.webp",
+   "x": 291,
+   "y": 158,
+   "w": 150,
+   "h": 38,
+   "group": "Body/Head",
+   "hidden": true,
+   "backing": false,
+   "z": 0.006,
+   "suspects": []
+  }
+ ]
+}
