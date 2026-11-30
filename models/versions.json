@@ -1,4 +1,10 @@
 {
+  "bobo_lab2": {
+    "version": "2026-11-30",
+    "build": "20261130-1135",
+    "note": "測試版（回歸中／未通過）：實驗室波波 GPT 部件版第一版",
+    "history": []
+  },
   "acad_carrot": {
     "version": "2026-11-09-r7",
     "build": "20261109-neck2",
