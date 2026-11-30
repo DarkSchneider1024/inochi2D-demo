@@ -5245,10 +5245,15 @@
     ]
   },
   "new_carrot": {
-    "version": "2026-11-30-shoulder2",
-    "build": "20261130-mgshoulder-oldfore",
-    "note": "測試版（回歸中／未通過）：金髮魔法師左肩補高（外套左前片 GPT 重畫）；講解前臂先退回舊版（新版手肘凸出，改照答案圖重做中）",
+    "version": "2026-11-30-mgexplain3",
+    "build": "20261130-mgexplain-answer",
+    "note": "測試版（回歸中／未通過）：金髮魔法師講解手照答案圖重拆（上臂＋前臂，袖口和手之間露出手腕、手肘不凸出），前臂膚色對齊臉；黑線比對 outline_魔法師講解.jpg",
     "history": [
+      {
+        "version": "2026-11-30-shoulder2",
+        "build": "20261130-mgshoulder-oldfore",
+        "note": "測試版（回歸中／未通過）：金髮魔法師左肩補高（外套左前片 GPT 重畫）；講解前臂先退回舊版（新版手肘凸出，改照答案圖重做中）"
+      },
       {
         "version": "2026-11-30-shoulder",
         "build": "20261130-mgshoulder-wrist",
