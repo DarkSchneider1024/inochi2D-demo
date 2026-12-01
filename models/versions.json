@@ -5018,7 +5018,7 @@
  "new_bobo": {
   "version": "2026-12-01",
   "build": "20261201-book-cover-discovery",
-  "note": "測試版（回歸中）：新增 Book:: Cover Discovery（0＝原封面、1＝《波波小發現》深藍金框封面，外形不變）",
+  "note": "拿書＋翻書；新增 Book:: Cover Discovery（0＝原封面、1＝《波波小發現》深藍金框封面），回歸 PASS（第 25 輪）",
   "history": [
    {
     "version": "2026-11-26",
