@@ -5300,10 +5300,15 @@
   ]
  },
  "new_carrot": {
-  "version": "2026-12-02-waveup3",
-  "build": "20261202-wave-upper-tucked",
-  "note": "測試版：綠髮揮手畫面右邊上臂請 GPT 重畫成袖子收進捲袖口裡，手肘下方不再多一截袖子（其他回歸項目使用者豁免）",
+  "version": "2026-12-02-waveans",
+  "build": "20261202-wave-L-from-answer",
+  "note": "測試版（回歸中）：綠髮揮手畫面右邊那隻手先用 Gemini 生全身答案圖（照畫面左邊那隻鏡像），再請 GPT 依答案圖拆「前臂＋手＋捲袖口」與「上臂袖子（含袖口下圓弧）」兩層；前臂網格放寬 2.5% 裝下整隻手",
   "history": [
+   {
+    "version": "2026-12-02-waveup3",
+    "build": "20261202-wave-upper-tucked",
+    "note": "測試版：綠髮揮手畫面右邊上臂請 GPT 重畫成袖子收進捲袖口裡，手肘下方不再多一截袖子（其他回歸項目使用者豁免）"
+   },
    {
     "version": "2026-12-02-waveup2",
     "build": "20261202-wave-upper-wide-cream",
