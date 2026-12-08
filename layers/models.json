@@ -737,7 +737,7 @@
   {
     "id": "new_carol_sit",
     "name": "new_carol_sit",
-    "build": "2026-11-15-r3",
+    "build": "2026-12-08-r4",
     "private": false,
     "category": "story"
   },
