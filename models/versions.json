@@ -7490,5 +7490,77 @@
         "note": "眼白遮罩、獨立虹膜、果凍眼物理與笑眼。只保留兩個眼睛按鈕。"
       }
     ]
+  },
+  "new_carol_head": {
+    "version": "2026-12-09",
+    "build": "20261209-flyhead",
+    "note": "測試版（回歸中）：新卡洛兒飛頭拆檔試做的頭檔，由整合版 new_carol（2026-12-08 版）拆出，不另生新圖；在 flyhead.html 組合。",
+    "history": []
+  },
+  "new_carol_body_default": {
+    "version": "2026-12-09",
+    "build": "20261209-flyhead",
+    "note": "測試版（回歸中）：新卡洛兒飛頭拆檔試做的身體檔，由整合版 new_carol（2026-12-08 版）拆出，不另生新圖；在 flyhead.html 組合。",
+    "history": []
+  },
+  "new_carol_body_academy": {
+    "version": "2026-12-09",
+    "build": "20261209-flyhead",
+    "note": "測試版（回歸中）：新卡洛兒飛頭拆檔試做的身體檔，由整合版 new_carol（2026-12-08 版）拆出，不另生新圖；在 flyhead.html 組合。",
+    "history": []
+  },
+  "new_carol_hat_carrot": {
+    "version": "2026-12-09",
+    "build": "20261209-flyhead",
+    "note": "測試版（回歸中）：新卡洛兒飛頭拆檔試做的頭飾檔，由整合版 new_carol（2026-12-08 版）拆出，不另生新圖；在 flyhead.html 組合。",
+    "history": []
+  },
+  "new_carol_hat_mage": {
+    "version": "2026-12-09",
+    "build": "20261209-flyhead",
+    "note": "測試版（回歸中）：新卡洛兒飛頭拆檔試做的頭飾檔，由整合版 new_carol（2026-12-08 版）拆出，不另生新圖；在 flyhead.html 組合。",
+    "history": []
+  },
+  "new_carol_hat_redhood": {
+    "version": "2026-12-09",
+    "build": "20261209-flyhead",
+    "note": "測試版（回歸中）：新卡洛兒飛頭拆檔試做的頭飾檔，由整合版 new_carol（2026-12-08 版）拆出，不另生新圖；在 flyhead.html 組合。",
+    "history": []
+  },
+  "new_carol_hat_xmas": {
+    "version": "2026-12-09",
+    "build": "20261209-flyhead",
+    "note": "測試版（回歸中）：新卡洛兒飛頭拆檔試做的頭飾檔，由整合版 new_carol（2026-12-08 版）拆出，不另生新圖；在 flyhead.html 組合。",
+    "history": []
+  },
+  "new_carol_hat_crown": {
+    "version": "2026-12-09",
+    "build": "20261209-flyhead",
+    "note": "測試版（回歸中）：新卡洛兒飛頭拆檔試做的頭飾檔，由整合版 new_carol（2026-12-08 版）拆出，不另生新圖；在 flyhead.html 組合。",
+    "history": []
+  },
+  "new_carol_hat_helmet": {
+    "version": "2026-12-09",
+    "build": "20261209-flyhead",
+    "note": "測試版（回歸中）：新卡洛兒飛頭拆檔試做的頭飾檔，由整合版 new_carol（2026-12-08 版）拆出，不另生新圖；在 flyhead.html 組合。",
+    "history": []
+  },
+  "new_carol_hat_elf_new": {
+    "version": "2026-12-09",
+    "build": "20261209-flyhead",
+    "note": "測試版（回歸中）：新卡洛兒飛頭拆檔試做的頭飾檔，由整合版 new_carol（2026-12-08 版）拆出，不另生新圖；在 flyhead.html 組合。",
+    "history": []
+  },
+  "new_carol_hat_elf_green": {
+    "version": "2026-12-09",
+    "build": "20261209-flyhead",
+    "note": "測試版（回歸中）：新卡洛兒飛頭拆檔試做的頭飾檔，由整合版 new_carol（2026-12-08 版）拆出，不另生新圖；在 flyhead.html 組合。",
+    "history": []
+  },
+  "new_carol_hat_star": {
+    "version": "2026-12-09",
+    "build": "20261209-flyhead",
+    "note": "測試版（回歸中）：新卡洛兒飛頭拆檔試做的頭飾檔，由整合版 new_carol（2026-12-08 版）拆出，不另生新圖；在 flyhead.html 組合。",
+    "history": []
   }
 }

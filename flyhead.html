@@ -1,0 +1,113 @@
+<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>新卡洛兒・飛頭組合（選頭＋選身體＋頭飾）測試版</title>
+<style>
+ body{margin:0;font:15px/1.5 "Microsoft JhengHei",sans-serif;background:#f4efe6;color:#333}
+ header{padding:10px 14px;background:#fff;border-bottom:1px solid #ddd} h1{font-size:18px;margin:0}
+ .wrap{display:flex;flex-wrap:wrap;gap:10px;padding:10px}
+ .panel{background:#fff;border:1px solid #ddd;border-radius:10px;padding:10px;min-width:260px;max-width:360px;flex:1}
+ .panel h3{margin:6px 0;font-size:15px} label{display:block;margin:3px 0}
+ button{margin:3px;padding:6px 10px;border-radius:8px;border:1px solid #bbb;background:#fafafa;font-size:14px}
+ button.on{background:#ffd9a8;border-color:#e08a2c}
+ canvas{background:linear-gradient(#fdf8ef,#efe3cf);border-radius:10px;border:1px solid #ddd;max-width:100%;touch-action:none}
+ #info{font-size:13px;color:#666;white-space:pre-line}
+</style>
+<header><h1>新卡洛兒・飛頭組合（測試版）</h1>
+<div style="font-size:13px">頭一個檔＋每套衣服一個身體檔＋頭飾檔，載入時合體；頭每格跟著身體的「脖子_接合點」走。<a href="official.html?model=new_carol">整合版 new_carol</a></div></header>
+<div class="wrap">
+ <canvas id="cv" width="720" height="1040"></canvas>
+ <div class="panel">
+  <h3>頭（髮型）</h3><div id="heads"></div>
+  <h3>身體（衣服）</h3><div id="bodies"></div>
+  <h3>頭飾</h3><div id="hats"></div>
+  <h3>動作</h3><div id="acts"></div>
+  <h3>表情</h3><div id="exprs"></div>
+  <label><input type="checkbox" id="cmp"> 旁邊放整合版對照（多載 80 MB）</label>
+  <div id="info">載入中…</div>
+ </div>
+</div>
+<script type="module">
+import { loadINP, Puppet, Renderer } from './inochi-full.js';
+import { mergeFlyhead } from './flyhead.js';
+import { vurl, vlabel } from './versions.js';
+const $ = (id) => document.getElementById(id);
+const man = await (await fetch('models/new_carol_parts.json', { cache: 'no-store' })).json();
+const q = new URLSearchParams(location.search);
+const sel = { head: q.get('head') || 'default', body: q.get('body') || 'default', hats: new Set((q.get('hats') ?? 'carrot').split(',').filter(Boolean)) };
+let act = 'idle', expr = '';
+const cache = {};
+const get = (f) => (cache[f] ??= loadINP(vurl('models/' + f)));
+const cv = $('cv'), R = new Renderer(cv);
+let P = null, PO = null, fixed = {}, RO = null, cvo = null;
+const HEADN = { default: '雙馬尾（預設）', academy: '學院服用（雙馬尾）', hair_down: '放下頭髮', gold: '金髮魔力', gold_short: '金髮短髮', gold_academy: '金髮學院髮', braid: '辮子' };
+const BODYN = { default: '水手服（預設）', academy: '學院服' };
+const HATN = { carrot: '蘿蔔髮飾', mage: '魔法帽', redhood: '小紅帽兜帽', xmas: '聖誕帽', crown: '金冠', helmet: '頭盔', elf_new: '小矮人帽', elf_green: '綠帽', star: '星星髮飾' };
+function buttons(el, items, isOn, click) {
+  el.innerHTML = '';
+  for (const [k, name] of items) { const b = document.createElement('button'); b.textContent = name; b.className = isOn(k) ? 'on' : ''; b.onclick = () => click(k); el.appendChild(b); }
+}
+function ui() {
+  buttons($('heads'), Object.keys(man.head.styles).map((k) => [k, HEADN[k] || k]), (k) => sel.head === k, (k) => { sel.head = k; build(); });
+  buttons($('bodies'), Object.keys(man.bodies).map((k) => [k, BODYN[k] || k]), (k) => sel.body === k, (k) => { sel.body = k; build(); });
+  buttons($('hats'), Object.keys(man.hats).map((k) => [k, HATN[k] || k]), (k) => sel.hats.has(k), (k) => { sel.hats.has(k) ? sel.hats.delete(k) : sel.hats.add(k); build(); });
+  buttons($('acts'), [['idle', '待機'], ['turn', '轉頭'], ['wave', '揮手'], ['walk', '走路'], ['explain', '講解'], ['point', '指'], ['think', '思考'], ['cover', '摀嘴'], ['bend', '彎腰／蹲']], (k) => act === k, (k) => { act = k; ui(); });
+  buttons($('exprs'), [['', '平常'], ['Expression:: Happy', '開心'], ['Expression:: Angry', '生氣'], ['Expression:: Sad', '難過'], ['Face:: Surprise', '驚訝'], ['Expression:: Star Eyes', '星星眼']], (k) => expr === k, (k) => { expr = k; ui(); });
+}
+async function build() {
+  ui();
+  $('info').textContent = '載入中…';
+  const hats = [...sel.hats];
+  const files = [man.bodies[sel.body].file, man.head.file, ...hats.map((h) => man.hats[h].file)];
+  const [body, head, ...hd] = await Promise.all(files.map(get));
+  fixed = { ...(man.bodies[sel.body].set || {}), ...(man.head.styles[sel.head] || {}) };
+  for (const h of hats) Object.assign(fixed, man.hats[h].headParams || {});
+  const d = mergeFlyhead({ body, head, hats: hd }, { set: fixed });
+  P = new Puppet(d); R.attach(P);
+  const mb = files.map((f) => man.report[f]?.bytes || 0).reduce((a, b) => a + b, 0) / 1e6;
+  $('info').textContent = `頭 ${man.head.file} ${vlabel('new_carol_head')}\n身體 ${files[0]} ${vlabel(files[0])}\n頭飾 ${hats.map((h) => man.hats[h].file).join('、') || '無'}\n合計 ${mb.toFixed(1)} MB（整合版 80 MB）`;
+  history.replaceState(null, '', `?head=${sel.head}&body=${sel.body}&hats=${hats.join(',')}`);
+  if ($('cmp').checked) await buildCmp();
+}
+async function buildCmp() {
+  if (!cvo) { cvo = document.createElement('canvas'); cvo.width = cv.width; cvo.height = cv.height; cv.after(cvo); RO = new Renderer(cvo); }
+  const o = await get('new_carol.inp'); PO = new Puppet(o); RO.attach(PO);
+}
+$('cmp').onchange = async () => { if ($('cmp').checked) await buildCmp(); else { PO = null; cvo?.remove(); cvo = null; } };
+const view = { cx: 0, cy: 40, scale: 0.47 };
+let t0 = performance.now(), last = t0;
+function pose(p, t, outfit) {
+  for (const x of p.params) if (!x.name.includes('Physics')) x.value = [...x.defaults];
+  for (const [k, v] of Object.entries(outfit)) p.set(k, v, 0);
+  const s = Math.sin;
+  p.set('Body:: Breath', 0.5 + 0.5 * s(t * 1.8));
+  p.set('Hair:: Sway', 0.15 * s(t * 1.3));
+  const blink = (t % 4) < 0.12 ? 1 : 0; p.set('Eye:: Left:: Blink', blink); p.set('Eye:: Right:: Blink', blink);
+  if (act === 'turn') { p.set('Head:: Yaw-Pitch', s(t * 1.1), 0.5 * s(t * 0.7)); p.set('Head:: Roll', 0.5 * s(t * 0.9)); }
+  if (act === 'wave') { p.set('Arm:: Wave', 1); p.set('Arm:: Wave:: Sway', s(t * 6)); p.set('Mouth:: Open', 0.5 + 0.5 * s(t * 9)); }
+  if (act === 'walk') {
+    const ph = t * 5;
+    p.set('Leg:: Right:: Stride', s(ph)); p.set('Leg:: Left:: Stride', -s(ph));
+    p.set('Leg:: Right:: Step', Math.max(0, s(ph))); p.set('Leg:: Left:: Step', Math.max(0, -s(ph)));
+    p.set('Arm:: Right:: Walk', -s(ph)); p.set('Arm:: Left:: Walk', s(ph));
+    p.set('Body:: Hop', -0.25 * Math.abs(s(ph))); p.set('Body:: Roll', 0.3 * s(ph)); p.set('Body:: Yaw-Pitch', 0.2 * s(ph), 0);
+  }
+  if (act === 'explain') { p.set('Arm:: Explain', 1); p.set('Arm:: Explain:: Sway', s(t * 2)); }
+  if (act === 'point') p.set('Arm:: Point Forward', 1);
+  if (act === 'think') p.set('Arm:: Think', 1);
+  if (act === 'cover') p.set('Arm:: Cover', 1);
+  if (act === 'bend') { p.set('Body:: Squat', 0.5 + 0.5 * s(t * 1.5)); p.set('Body:: Yaw-Pitch', 0.6 * s(t), -0.8); p.set('Body:: Roll', 0.6 * s(t * 0.8)); }
+  if (expr) p.set(expr, 1);
+}
+function frame(now) {
+  const t = (now - t0) / 1000, dt = Math.min(0.05, (now - last) / 1000); last = now;
+  if (P) { pose(P, t, fixed); P.update(); P.stepPhysics(dt); P.update(); R.draw(view); }
+  if (PO && RO) {
+    const of = sel.body === 'academy' ? { 'Outfit:: Academy': 1 } : {};
+    Object.assign(of, man.head.styles[sel.head] || {});
+    if (sel.hats.has('mage')) of['Outfit:: Hat'] = 1;
+    pose(PO, t, of); PO.update(); PO.stepPhysics(dt); PO.update(); RO.draw(view);
+  }
+  requestAnimationFrame(frame);
+}
+await build();
+requestAnimationFrame(frame);
+</script></html>

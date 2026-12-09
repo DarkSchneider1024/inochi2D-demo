@@ -1,0 +1,82 @@
+<!doctype html><html><meta charset="utf-8"><title>飛頭拆檔 vs 整合版 並排比對</title>
+<style>body{background:#888;font:13px sans-serif}canvas{background:#fff;margin:2px}</style>
+<!-- 2026-12-09 新卡洛兒飛頭拆檔 QA：?rt=full（Demo 的 inochi-full.js）或 ?rt=lite（影片舞台 stage.js 用的 inochi-lite.js）
+     window.runCompare() 逐姿勢渲染整合版 new_carol 與合體版（頭＋身體＋頭飾），回傳每格兩張圖與像素差。 -->
+<body><div id="log">loading…</div>
+<script type="module">
+import { mergeFlyhead, presetFromManifest } from '../flyhead.js';
+const q = new URLSearchParams(location.search), rt = q.get('rt') || 'full';
+const RT = await import(rt === 'lite' ? './inochi-lite-stage.js' : '../inochi-full.js');
+const { loadINP, Puppet } = RT;
+const W = 640, H = 1000;
+const man = await (await fetch('../models/new_carol_parts.json', { cache: 'no-cache' })).json();
+const cache = {};
+const get = async (f) => (cache[f] ??= await loadINP('../models/' + f));
+const orig = await get('new_carol.inp');
+async function composite(preset) {
+  const pr = presetFromManifest(man, preset);
+  const d = mergeFlyhead({ body: await get(pr.body), head: await get(pr.head), hats: await Promise.all(pr.hats.map(get)) }, { set: pr.set });
+  return d;
+}
+function mkRenderer() {
+  const cv = document.createElement('canvas'); cv.width = W; cv.height = H; document.body.appendChild(cv);
+  if (rt === 'lite') {   // the lite runtime has its own tiny Renderer; same draw order as the stage
+    const r = new RT.Renderer(cv); return { cv, r };
+  }
+  return { cv, r: new RT.Renderer(cv) };
+}
+const POSES = {
+  rest: {},
+  yawR: { 'Head:: Yaw-Pitch': [1, 0] },
+  yawL_up: { 'Head:: Yaw-Pitch': [-1, 1] },
+  roll: { 'Head:: Roll': [1, 0], 'Head:: Yaw-Pitch': [0.5, -0.6] },
+  wave: { 'Arm:: Wave': [1, 0], 'Arm:: Wave:: Sway': [1, 0], 'Head:: Yaw-Pitch': [0.3, 0.2] },
+  walk: { 'Leg:: Right:: Step': [1, 0], 'Leg:: Right:: Stride': [0.8, 0], 'Leg:: Left:: Stride': [-0.8, 0], 'Arm:: Right:: Walk': [0.8, 0], 'Arm:: Left:: Walk': [-0.8, 0],
+    'Body:: Yaw-Pitch': [0.6, 0.3], 'Body:: Roll': [0.6, 0], 'Body:: Hop': [0.5, 0], 'Body:: Breath': [1, 0], 'Head:: Yaw-Pitch': [0.6, 0] },
+  bend: { 'Body:: Squat': [1, 0], 'Body:: Yaw-Pitch': [-0.8, -0.8], 'Body:: X:: Move': [0.7, 0], 'Body:: Roll': [-1, 0] },
+  explain: { 'Arm:: Explain': [1, 0], 'Arm:: Explain:: Sway': [0.6, 0], 'Expression:: Happy': [1, 0], 'Mouth:: Open': [0.7, 0] },
+  think: { 'Arm:: Think': [1, 0], 'Expression:: Sad': [1, 0] },
+  cover: { 'Arm:: Cover': [1, 0], 'Face:: Surprise': [1, 0] },
+  point: { 'Arm:: Point Forward': [1, 0], 'Expression:: Angry': [1, 0] },
+};
+const VARIANTS = {   // name -> [integrated outfit params, composite preset]
+  default: [{}, 'default'],
+  academy: [{ 'Outfit:: Academy': 1 }, 'academy'],
+  academy_hat: [{ 'Outfit:: Academy': 1, 'Outfit:: Hat': 1 }, 'academy_hat'],
+};
+function pose(p, fixed, ps) {
+  for (const x of p.params) x.value = [...x.defaults];
+  for (const [k, v] of Object.entries(fixed)) p.set(k, v, 0);
+  for (const [k, v] of Object.entries(ps)) p.set(k, v[0], v[1]);
+  p.update();
+}
+const view = { cx: 0, cy: 60, scale: 0.46 };
+function grab(cv) { const c = document.createElement('canvas'); c.width = W; c.height = H; const x = c.getContext('2d'); x.drawImage(cv, 0, 0); return x.getImageData(0, 0, W, H).data; }
+window.runCompare = async (variants = Object.keys(VARIANTS), poses = Object.keys(POSES)) => {
+  const res = [];
+  const A = mkRenderer(), B = mkRenderer();
+  const pa = new Puppet(orig); A.r.attach(pa);
+  for (const v of variants) {
+    const [ofix, preset] = VARIANTS[v];
+    const d = await composite(preset); const pb = new Puppet(d); B.r.attach(pb);
+    for (const ps of poses) {
+      pose(pa, ofix, POSES[ps]); A.r.draw(view);
+      pose(pb, d.fixed, POSES[ps]); B.r.draw(view);
+      const a = grab(A.cv), b = grab(B.cv);
+      let union = 0, diff = 0, maxd = 0;
+      for (let i = 0; i < a.length; i += 4) {
+        if (a[i + 3] < 8 && b[i + 3] < 8) continue;
+        union++;
+        const m = Math.max(Math.abs(a[i] - b[i]), Math.abs(a[i + 1] - b[i + 1]), Math.abs(a[i + 2] - b[i + 2]), Math.abs(a[i + 3] - b[i + 3]));
+        if (m > 24) diff++;
+        if (m > maxd) maxd = m;
+      }
+      res.push({ variant: v, pose: ps, union, diffPx: diff, diffPct: +(100 * diff / union).toFixed(4), maxd,
+        a: A.cv.toDataURL('image/png'), b: B.cv.toDataURL('image/png') });
+    }
+  }
+  return res;
+};
+document.getElementById('log').textContent = 'ready ' + rt;
+window.ready = true;
+</script></body></html>

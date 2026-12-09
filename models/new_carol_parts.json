@@ -1,0 +1,234 @@
+{
+ "character": "new_carol",
+ "built": "2026-12-09",
+ "source": "new_carol.inp",
+ "anchor": "脖子_接合點",
+ "headNode": "Head",
+ "head": {
+  "file": "new_carol_head.inp",
+  "styles": {
+   "default": {},
+   "academy": {
+    "Outfit:: Academy": 1
+   },
+   "hair_down": {
+    "Outfit:: Hair Down": 1
+   },
+   "gold": {
+    "Outfit:: Gold Magic": 1
+   },
+   "gold_short": {
+    "Outfit:: Gold Magic": 1,
+    "Outfit:: Gold Short": 1
+   },
+   "gold_academy": {
+    "Outfit:: Gold Magic": 1,
+    "Outfit:: Academy": 1
+   },
+   "braid": {
+    "Outfit:: Gold Magic": 1,
+    "Outfit:: Academy": 1,
+    "Hair:: Braid": 1
+   }
+  }
+ },
+ "bodies": {
+  "default": {
+   "file": "new_carol_body_default.inp",
+   "outfit": {},
+   "set": {}
+  },
+  "academy": {
+   "file": "new_carol_body_academy.inp",
+   "outfit": {
+    "Outfit:: Academy": 1
+   },
+   "set": {
+    "Outfit:: Stockings": 1
+   }
+  }
+ },
+ "hats": {
+  "carrot": {
+   "file": "new_carol_hat_carrot.inp",
+   "parts": [
+    "髮飾_蘿蔔",
+    "髮飾_葉_R",
+    "髮飾_葉_L"
+   ],
+   "headParams": {}
+  },
+  "mage": {
+   "file": "new_carol_hat_mage.inp",
+   "parts": [
+    "魔法帽_帽簷後",
+    "魔法帽_帽身",
+    "魔法帽_帽簷前"
+   ],
+   "headParams": {
+    "Outfit:: Hat": 1
+   }
+  },
+  "redhood": {
+   "file": "new_carol_hat_redhood.inp",
+   "parts": [
+    "小紅帽_兜帽後",
+    "小紅帽_兜帽前"
+   ],
+   "headParams": {}
+  },
+  "xmas": {
+   "file": "new_carol_hat_xmas.inp",
+   "parts": [
+    "聖誕_帽子"
+   ],
+   "headParams": {}
+  },
+  "crown": {
+   "file": "new_carol_hat_crown.inp",
+   "parts": [
+    "公主_金冠"
+   ],
+   "headParams": {}
+  },
+  "helmet": {
+   "file": "new_carol_hat_helmet.inp",
+   "parts": [
+    "桂妮薇兒_頭盔"
+   ],
+   "headParams": {}
+  },
+  "elf_new": {
+   "file": "new_carol_hat_elf_new.inp",
+   "parts": [
+    "小矮人新衣_帽"
+   ],
+   "headParams": {}
+  },
+  "elf_green": {
+   "file": "new_carol_hat_elf_green.inp",
+   "parts": [
+    "小矮人_綠帽"
+   ],
+   "headParams": {
+    "Acc:: Elf Hat": 1
+   }
+  },
+  "star": {
+   "file": "new_carol_hat_star.inp",
+   "parts": [
+    "藍仙女髮_星星髮飾"
+   ],
+   "headParams": {}
+  }
+ },
+ "presets": {
+  "default": {
+   "head": "default",
+   "body": "default",
+   "hats": [
+    "carrot"
+   ]
+  },
+  "academy": {
+   "head": "academy",
+   "body": "academy",
+   "hats": [
+    "carrot"
+   ]
+  },
+  "academy_hat": {
+   "head": "academy",
+   "body": "academy",
+   "hats": [
+    "mage"
+   ]
+  }
+ },
+ "report": {
+  "new_carol_head.inp": {
+   "bytes": 34487110,
+   "nodes": 164,
+   "parts": 123,
+   "params": 74,
+   "textures": 123
+  },
+  "new_carol_body_default.inp": {
+   "bytes": 6630774,
+   "nodes": 43,
+   "parts": 38,
+   "params": 47,
+   "textures": 38
+  },
+  "new_carol_body_academy.inp": {
+   "bytes": 6101486,
+   "nodes": 42,
+   "parts": 37,
+   "params": 47,
+   "textures": 37
+  },
+  "new_carol_hat_carrot.inp": {
+   "bytes": 436457,
+   "nodes": 5,
+   "parts": 3,
+   "params": 3,
+   "textures": 3
+  },
+  "new_carol_hat_mage.inp": {
+   "bytes": 808649,
+   "nodes": 5,
+   "parts": 3,
+   "params": 4,
+   "textures": 3
+  },
+  "new_carol_hat_redhood.inp": {
+   "bytes": 939403,
+   "nodes": 4,
+   "parts": 2,
+   "params": 4,
+   "textures": 2
+  },
+  "new_carol_hat_xmas.inp": {
+   "bytes": 497729,
+   "nodes": 3,
+   "parts": 1,
+   "params": 4,
+   "textures": 1
+  },
+  "new_carol_hat_crown.inp": {
+   "bytes": 379539,
+   "nodes": 3,
+   "parts": 1,
+   "params": 4,
+   "textures": 1
+  },
+  "new_carol_hat_helmet.inp": {
+   "bytes": 510657,
+   "nodes": 3,
+   "parts": 1,
+   "params": 4,
+   "textures": 1
+  },
+  "new_carol_hat_elf_new.inp": {
+   "bytes": 472290,
+   "nodes": 3,
+   "parts": 1,
+   "params": 4,
+   "textures": 1
+  },
+  "new_carol_hat_elf_green.inp": {
+   "bytes": 483898,
+   "nodes": 3,
+   "parts": 1,
+   "params": 4,
+   "textures": 1
+  },
+  "new_carol_hat_star.inp": {
+   "bytes": 398164,
+   "nodes": 3,
+   "parts": 1,
+   "params": 4,
+   "textures": 1
+  }
+ }
+}
