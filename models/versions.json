@@ -5739,10 +5739,15 @@
     ]
   },
   "new_carrot_side": {
-    "version": "2026-12-08-mgpoint-shoulder",
-    "build": "20261208-mage-point-shoulder",
-    "note": "測試版（回歸中）：側面金髮魔法師「指」的手臂接回肩線——照答案圖（模型擺姿勢渲染→GPT 修肩線）由 GPT 重拆整條手臂，肩頭不再從外套肩線上方凸出；含 11-28 後本機已用的翹髮後腦等修正",
+    "version": "2026-12-09-goldhair-e",
+    "build": "20261209-goldhair-e",
+    "note": "測試版（回歸中）：側面金髮魔法師頭髮改成使用者選的候選 E（B 的頭頂刺＋A 的後腦），不再往四面八方炸開；後髮、前髮左中右四片照答案圖由 GPT 重拆，左鬢不再蓋住耳朵",
     "history": [
+      {
+        "version": "2026-12-08-mgpoint-shoulder",
+        "build": "20261208-mage-point-shoulder",
+        "note": "測試版（回歸中）：側面金髮魔法師「指」的手臂接回肩線——照答案圖（模型擺姿勢渲染→GPT 修肩線）由 GPT 重拆整條手臂，肩頭不再從外套肩線上方凸出；含 11-28 後本機已用的翹髮後腦等修正"
+      },
       {
         "version": "2026-11-24-onepiece-test",
         "build": "20261124-nowave",
