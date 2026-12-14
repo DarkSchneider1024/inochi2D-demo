@@ -5749,10 +5749,15 @@
     ]
   },
   "new_carrot_side": {
-    "version": "2026-12-09-goldhair-e",
-    "build": "20261209-goldhair-e",
-    "note": "定稿（2026-12-09 使用者接受，回歸第 19 輪 PASS）：側面金髮魔法師頭髮改成使用者選的候選 E（B 的頭頂刺＋A 的後腦），不再往四面八方炸開；後髮、前髮左中右四片照答案圖由 GPT 重拆，左鬢不再蓋住耳朵",
+    "version": "2026-12-14-coatfront",
+    "build": "20261214-coatfront",
+    "note": "NB3 拆層修復金髮魔法師側面走路披風：新增「魔法師_外套前片」排在近側腿之上、書包與手臂之下並綁定 Skirt:: Sway 與大腿微幅跟隨；外套主片同步移除左側下擺消除雙層殘影（走路 8 格全過、走路 3/8 黑線 2px 答案命中 95.2%）。",
     "history": [
+      {
+        "version": "2026-12-09-goldhair-e",
+        "build": "20261209-goldhair-e",
+        "note": "定稿（2026-12-09 使用者接受，回歸第 19 輪 PASS）：側面金髮魔法師頭髮改成使用者選的候選 E（B 的頭頂刺＋A 的後腦），不再往四面八方炸開；後髮、前髮左中右四片照答案圖由 GPT 重拆，左鬢不再蓋住耳朵"
+      },
       {
         "version": "2026-12-08-mgpoint-shoulder",
         "build": "20261208-mage-point-shoulder",
@@ -7576,6 +7581,66 @@
     "version": "2026-12-09",
     "build": "20261209-flyhead",
     "note": "測試版（回歸中）：新卡洛兒飛頭拆檔試做的頭飾檔，由整合版 new_carol（2026-12-08 版）拆出，不另生新圖；在 flyhead.html 組合。",
+    "history": []
+  },
+  "new_carol_body_redhood": {
+    "version": "2026-12-14",
+    "build": "20261214-flyhead12",
+    "note": "新卡洛兒飛頭拆檔全部 12 套身體補齊（與整合版 new_carol 逐套靜止像素比對 0 px 差異）；在 flyhead.html 組合。",
+    "history": []
+  },
+  "new_carol_body_alice": {
+    "version": "2026-12-14",
+    "build": "20261214-flyhead12",
+    "note": "新卡洛兒飛頭拆檔全部 12 套身體補齊（與整合版 new_carol 逐套靜止像素比對 0 px 差異）；在 flyhead.html 組合。",
+    "history": []
+  },
+  "new_carol_body_elf_rags": {
+    "version": "2026-12-14",
+    "build": "20261214-flyhead12",
+    "note": "新卡洛兒飛頭拆檔全部 12 套身體補齊（與整合版 new_carol 逐套靜止像素比對 0 px 差異）；在 flyhead.html 組合。",
+    "history": []
+  },
+  "new_carol_body_elf_new": {
+    "version": "2026-12-14",
+    "build": "20261214-flyhead12",
+    "note": "新卡洛兒飛頭拆檔全部 12 套身體補齊（與整合版 new_carol 逐套靜止像素比對 0 px 差異）；在 flyhead.html 組合。",
+    "history": []
+  },
+  "new_carol_body_duo": {
+    "version": "2026-12-14",
+    "build": "20261214-flyhead12",
+    "note": "新卡洛兒飛頭拆檔全部 12 套身體補齊（與整合版 new_carol 逐套靜止像素比對 0 px 差異）；在 flyhead.html 組合。",
+    "history": []
+  },
+  "new_carol_body_blue_fairy": {
+    "version": "2026-12-14",
+    "build": "20261214-flyhead12",
+    "note": "新卡洛兒飛頭拆檔全部 12 套身體補齊（與整合版 new_carol 逐套靜止像素比對 0 px 差異）；在 flyhead.html 組合。",
+    "history": []
+  },
+  "new_carol_body_guinevere": {
+    "version": "2026-12-14",
+    "build": "20261214-flyhead12",
+    "note": "新卡洛兒飛頭拆檔全部 12 套身體補齊（與整合版 new_carol 逐套靜止像素比對 0 px 差異）；在 flyhead.html 組合。",
+    "history": []
+  },
+  "new_carol_body_lynette": {
+    "version": "2026-12-14",
+    "build": "20261214-flyhead12",
+    "note": "新卡洛兒飛頭拆檔全部 12 套身體補齊（與整合版 new_carol 逐套靜止像素比對 0 px 差異）；在 flyhead.html 組合。",
+    "history": []
+  },
+  "new_carol_body_xmas": {
+    "version": "2026-12-14",
+    "build": "20261214-flyhead12",
+    "note": "新卡洛兒飛頭拆檔全部 12 套身體補齊（與整合版 new_carol 逐套靜止像素比對 0 px 差異）；在 flyhead.html 組合。",
+    "history": []
+  },
+  "new_carol_body_princess": {
+    "version": "2026-12-14",
+    "build": "20261214-flyhead12",
+    "note": "新卡洛兒飛頭拆檔全部 12 套身體補齊（與整合版 new_carol 逐套靜止像素比對 0 px 差異）；在 flyhead.html 組合。",
     "history": []
   }
 }

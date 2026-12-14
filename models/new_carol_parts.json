@@ -46,6 +46,76 @@
    "set": {
     "Outfit:: Stockings": 1
    }
+  },
+  "redhood": {
+   "file": "new_carol_body_redhood.inp",
+   "outfit": {
+    "Outfit:: Red Hood": 1
+   },
+   "set": {}
+  },
+  "alice": {
+   "file": "new_carol_body_alice.inp",
+   "outfit": {
+    "Outfit:: Alice": 1
+   },
+   "set": {}
+  },
+  "elf_rags": {
+   "file": "new_carol_body_elf_rags.inp",
+   "outfit": {
+    "Outfit:: Elf Rags": 1
+   },
+   "set": {}
+  },
+  "elf_new": {
+   "file": "new_carol_body_elf_new.inp",
+   "outfit": {
+    "Outfit:: Elf New": 1
+   },
+   "set": {}
+  },
+  "duo": {
+   "file": "new_carol_body_duo.inp",
+   "outfit": {
+    "Outfit:: Duo": 1
+   },
+   "set": {}
+  },
+  "blue_fairy": {
+   "file": "new_carol_body_blue_fairy.inp",
+   "outfit": {
+    "Outfit:: Blue Fairy": 1
+   },
+   "set": {}
+  },
+  "guinevere": {
+   "file": "new_carol_body_guinevere.inp",
+   "outfit": {
+    "Outfit:: Guinevere": 1
+   },
+   "set": {}
+  },
+  "lynette": {
+   "file": "new_carol_body_lynette.inp",
+   "outfit": {
+    "Outfit:: Lynette": 1
+   },
+   "set": {}
+  },
+  "xmas": {
+   "file": "new_carol_body_xmas.inp",
+   "outfit": {
+    "Outfit:: Xmas": 1
+   },
+   "set": {}
+  },
+  "princess": {
+   "file": "new_carol_body_princess.inp",
+   "outfit": {
+    "Outfit:: Lilliput Princess": 1
+   },
+   "set": {}
   }
  },
  "hats": {
@@ -154,7 +224,7 @@
    "textures": 123
   },
   "new_carol_body_default.inp": {
-   "bytes": 6630774,
+   "bytes": 6276751,
    "nodes": 43,
    "parts": 38,
    "params": 47,
@@ -167,64 +237,134 @@
    "params": 47,
    "textures": 37
   },
+  "new_carol_body_redhood.inp": {
+   "bytes": 4160406,
+   "nodes": 35,
+   "parts": 30,
+   "params": 44,
+   "textures": 30
+  },
+  "new_carol_body_alice.inp": {
+   "bytes": 3570132,
+   "nodes": 21,
+   "parts": 16,
+   "params": 44,
+   "textures": 16
+  },
+  "new_carol_body_elf_rags.inp": {
+   "bytes": 4485056,
+   "nodes": 33,
+   "parts": 28,
+   "params": 44,
+   "textures": 28
+  },
+  "new_carol_body_elf_new.inp": {
+   "bytes": 4577456,
+   "nodes": 42,
+   "parts": 37,
+   "params": 44,
+   "textures": 37
+  },
+  "new_carol_body_duo.inp": {
+   "bytes": 3530838,
+   "nodes": 24,
+   "parts": 19,
+   "params": 43,
+   "textures": 19
+  },
+  "new_carol_body_blue_fairy.inp": {
+   "bytes": 4281864,
+   "nodes": 21,
+   "parts": 16,
+   "params": 44,
+   "textures": 16
+  },
+  "new_carol_body_guinevere.inp": {
+   "bytes": 3922553,
+   "nodes": 22,
+   "parts": 17,
+   "params": 44,
+   "textures": 17
+  },
+  "new_carol_body_lynette.inp": {
+   "bytes": 3889798,
+   "nodes": 23,
+   "parts": 18,
+   "params": 44,
+   "textures": 18
+  },
+  "new_carol_body_xmas.inp": {
+   "bytes": 6408935,
+   "nodes": 49,
+   "parts": 41,
+   "params": 50,
+   "textures": 41
+  },
+  "new_carol_body_princess.inp": {
+   "bytes": 7710292,
+   "nodes": 41,
+   "parts": 36,
+   "params": 47,
+   "textures": 36
+  },
   "new_carol_hat_carrot.inp": {
-   "bytes": 436457,
+   "bytes": 363669,
    "nodes": 5,
    "parts": 3,
    "params": 3,
    "textures": 3
   },
   "new_carol_hat_mage.inp": {
-   "bytes": 808649,
+   "bytes": 630176,
    "nodes": 5,
    "parts": 3,
    "params": 4,
    "textures": 3
   },
   "new_carol_hat_redhood.inp": {
-   "bytes": 939403,
+   "bytes": 724344,
    "nodes": 4,
    "parts": 2,
    "params": 4,
    "textures": 2
   },
   "new_carol_hat_xmas.inp": {
-   "bytes": 497729,
+   "bytes": 370219,
    "nodes": 3,
    "parts": 1,
    "params": 4,
    "textures": 1
   },
   "new_carol_hat_crown.inp": {
-   "bytes": 379539,
+   "bytes": 355919,
    "nodes": 3,
    "parts": 1,
    "params": 4,
    "textures": 1
   },
   "new_carol_hat_helmet.inp": {
-   "bytes": 510657,
+   "bytes": 409627,
    "nodes": 3,
    "parts": 1,
    "params": 4,
    "textures": 1
   },
   "new_carol_hat_elf_new.inp": {
-   "bytes": 472290,
+   "bytes": 410269,
    "nodes": 3,
    "parts": 1,
    "params": 4,
    "textures": 1
   },
   "new_carol_hat_elf_green.inp": {
-   "bytes": 483898,
+   "bytes": 372620,
    "nodes": 3,
    "parts": 1,
    "params": 4,
    "textures": 1
   },
   "new_carol_hat_star.inp": {
-   "bytes": 398164,
+   "bytes": 372530,
    "nodes": 3,
    "parts": 1,
    "params": 4,
