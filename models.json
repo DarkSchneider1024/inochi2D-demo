@@ -1,9 +1,9 @@
 [
   {
-    "id": "hong",
-    "name": "紅",
-    "file": "models/hong.inp",
-    "thumb": "thumbs/hong.png",
+    "id": "hong_fold",
+    "name": "紅（骨架・折紙轉頭 第一版）",
+    "file": "models/hong_fold.inp",
+    "thumb": "thumbs/hong_fold.png",
     "noIdleArms": false,
     "desc": "黑長直學生服少女・骨架加網格變形・2.5D 折紙轉頭・待機／觸碰／轉頭動作（第一版：眨眼暫用睜眼圖折起來，嘴型和閉眼圖待補）"
   },
